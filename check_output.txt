@@ -1,0 +1,17 @@
+Positive Bernstein leaves [10, 25, 1, 1, 1]
+Rejected two altered field polynomials
+State, vacuum and adjoint identities exact
+Field, density and jump bounds, integral >= 212355/577576
+Rejected an altered adjoint coefficient
+ 1 0.024 0.064 adjoint=-0.002434547 physical=-0.002434547
+ 1 0.067 0.105 adjoint=-0.003568492 physical=-0.003568492
+ 1 0.092 0.135 adjoint=-0.003300737 physical=-0.003300737
+ 4 0.024 0.064 adjoint=-0.005286523 physical=-0.005286523
+ 4 0.067 0.105 adjoint=-0.011474313 physical=-0.011474313
+ 4 0.092 0.135 adjoint=-0.012129347 physical=-0.012129347
+ 8 0.024 0.064 adjoint=-0.005263507 physical=-0.005263507
+ 8 0.067 0.105 adjoint=-0.013398057 physical=-0.013398057
+ 8 0.092 0.135 adjoint=-0.010211108 physical=-0.010211108
+12 0.024 0.064 adjoint=-0.004925973 physical=-0.004925973
+12 0.067 0.105 adjoint=-0.013335102 physical=-0.013335102
+12 0.092 0.135 adjoint=-0.004911155 physical=-0.004911155
